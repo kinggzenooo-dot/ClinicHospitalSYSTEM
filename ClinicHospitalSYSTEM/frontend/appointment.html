@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointments | Ganzon Clinic</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-booking">
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand-mark" href="index.html">
+                <span class="brand-mark__badge">GC</span>
+                <span class="brand-mark__text">
+                    <strong>Ganzon Clinic</strong>
+                    <small>Private Care Network</small>
+                </span>
+            </a>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="departments.html">Services</a>
+                <a href="appointment.html" class="active">Appointments</a>
+                <a href="records.html">Records</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="appointment-shell">
+        <!-- Left panel -->
+        <section class="booking-aside">
+            <span class="eyebrow">Appointment Request</span>
+            <h1>Schedule your clinic visit</h1>
+            <p>
+                Complete the form to book a consultation. Your slot is confirmed immediately upon submission.
+            </p>
+
+            <div class="aside-stack">
+                <div class="aside-card">
+                    <strong>Availability check</strong>
+                    <p>The system verifies schedule availability for your selected service before confirming.</p>
+                </div>
+                <div class="aside-card">
+                    <strong>Instant confirmation</strong>
+                    <p>Billing is processed and a confirmation summary is generated right after submission.</p>
+                </div>
+                <div class="aside-card">
+                    <strong>Need help choosing?</strong>
+                    <p>Visit the Services page to compare clinicians, schedules, and consultation details.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right form -->
+        <section class="booking-form-wrap">
+            <div class="form-surface">
+                <div class="form-intro">
+                    <span class="eyebrow">Patient Information</span>
+                    <h2>Book an appointment</h2>
+                    <p>Enter your details below to continue.</p>
+                </div>
+
+                <form id="appointment-form" class="modern-form">
+                    <div class="form-grid two-col">
+                        <label class="input-card" for="patientName">
+                            <span>Patient Name</span>
+                            <input id="patientName" name="patientName" type="text" placeholder="Ana Mendoza" required>
+                        </label>
+                        <label class="input-card" for="patientEmail">
+                            <span>Email Address</span>
+                            <input id="patientEmail" name="patientEmail" type="email" placeholder="ana@example.com" required>
+                        </label>
+                    </div>
+
+                    <div class="form-grid three-col">
+                        <label class="input-card" for="serviceCode">
+                            <span>Healthcare Service</span>
+                            <select id="serviceCode" name="serviceCode" required>
+                                <option value="WELLNESS">Wellness Consultation</option>
+                                <option value="PEDIATRICS">Pediatrics Visit</option>
+                                <option value="CARDIOLOGY">Cardiology Review</option>
+                                <option value="WOMENS_HEALTH">Women's Health</option>
+                            </select>
+                        </label>
+                        <label class="input-card" for="appointmentDate">
+                            <span>Appointment Date</span>
+                            <input id="appointmentDate" name="appointmentDate" type="date" required>
+                        </label>
+                        <label class="input-card" for="sessionsRequested">
+                            <span>Sessions</span>
+                            <input id="sessionsRequested" name="sessionsRequested" type="number" min="1" max="3" value="1" required>
+                        </label>
+                    </div>
+
+                    <label class="input-card" for="cardNumber">
+                        <span>Billing Card Number</span>
+                        <input id="cardNumber" name="cardNumber" type="text" minlength="4" placeholder="4111 1111 1111 1111" required>
+                        <small>For demonstration purposes, any card number with at least 4 digits is accepted.</small>
+                    </label>
+
+                    <div id="appointment-status" class="status-card neutral">
+                        <strong>Ready to schedule</strong>
+                        <p>Your request will be processed after submission.</p>
+                    </div>
+
+                    <div class="hero-actions compact-actions">
+                        <button class="btn btn-primary" type="submit">Confirm Appointment</button>
+                        <a class="btn btn-secondary" href="departments.html">View Service Availability</a>
+                        <a class="btn btn-ghost" href="records.html">Open Saved Records</a>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/common.js"></script>
+    <script src="js/appointment.js"></script>
+</body>
+</html>

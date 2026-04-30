@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmation | Ganzon Clinic</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-confirmation">
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand-mark" href="index.html">
+                <span class="brand-mark__badge">GC</span>
+                <span class="brand-mark__text">
+                    <strong>Ganzon Clinic</strong>
+                    <small>Private Care Network</small>
+                </span>
+            </a>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="departments.html">Services</a>
+                <a href="appointment.html">Appointments</a>
+                <a href="records.html">Records</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="confirmation-shell">
+        <div class="container">
+            <div class="confirmation-main">
+                <div class="confirm-header">
+                    <span class="eyebrow">Appointment Confirmation</span>
+                    <h1>Your visit summary is ready.</h1>
+                    <p>Review your patient details, selected service, scheduled date, and billing result below.</p>
+                    <div id="confirmation-status" class="status-card neutral">
+                        <strong>Loading summary</strong>
+                        <p>Your appointment details are being prepared.</p>
+                    </div>
+                </div>
+
+                <article class="summary-board">
+                    <div class="summary-board__header">
+                        <span class="eyebrow">Patient Summary</span>
+                        <h2>Appointment details</h2>
+                    </div>
+                    <div id="appointment-summary" class="summary-grid-list"></div>
+                </article>
+            </div>
+
+            <aside class="next-steps-panel">
+                <h3>Need another booking?</h3>
+                <p>Return to the booking flow to create another appointment or review service availability across all departments.</p>
+                <div class="hero-actions compact-actions stacked-mobile">
+                    <a class="btn btn-primary" href="appointment.html">Book Another Visit</a>
+                    <a class="btn btn-ghost" style="color:rgba(255,255,255,0.70);border-color:rgba(255,255,255,0.18);" href="departments.html">Review Services</a>
+                    <a class="btn btn-ghost" style="color:rgba(255,255,255,0.70);border-color:rgba(255,255,255,0.18);" href="records.html">Open Records</a>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <strong>Ganzon Clinic</strong>
+                <span>Healthcare Appointment System</span>
+            </div>
+            <div class="footer-right">
+                <a href="appointment.html">Book Again</a>
+                <a href="records.html">Records</a>
+                <span class="footer-copy">© <span id="year"></span> Ganzon Clinic</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <script src="js/common.js"></script>
+    <script src="js/confirmation.js"></script>
+</body>
+</html>

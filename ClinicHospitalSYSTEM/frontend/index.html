@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganzon Clinic | Your Health, Our Priority</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-home">
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand-mark" href="index.html">
+                <span class="brand-mark__badge">GC</span>
+                <span class="brand-mark__text">
+                    <strong>Ganzon Clinic</strong>
+                    <small>Private Care Network</small>
+                </span>
+            </a>
+            <nav class="main-nav">
+                <a href="index.html" class="active">Home</a>
+                <a href="departments.html">Services</a>
+                <a href="appointment.html">Appointments</a>
+                <a href="records.html">Records</a>
+            </nav>
+            <a class="btn btn-primary" href="appointment.html">Book Appointment</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="home-hero">
+            <div class="container">
+                <div class="home-hero-copy">
+                    <span class="eyebrow">Healthcare Appointment Portal</span>
+                    <h1>Quality care, <em>made simple</em> and accessible.</h1>
+                    <p>
+                        Ganzon Clinic offers a seamless booking experience for wellness, cardiology,
+                        pediatrics, and women's health consultations — all in one place.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="appointment.html">Schedule a Visit</a>
+                        <a class="btn btn-ghost" style="color:rgba(255,255,255,0.75);border-color:rgba(255,255,255,0.20);" href="/departments.html">Explore Services</a>
+                    </div>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-box">
+                        <span class="stat-num">4</span>
+                        <span class="stat-label">Active Departments</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">Online Booking</span>
+                    </div>
+                    <div class="stat-box span-2">
+                        <strong style="font-family:var(--font-display);font-size:1rem;color:white;">Same-day confirmations</strong>
+                        <p>Your appointment is confirmed the moment you submit — no waiting, no callbacks.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Overview -->
+        <section class="home-services">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="eyebrow">Our Services</span>
+                        <h2>Specialized care for every patient</h2>
+                    </div>
+                    <a class="text-link" href="departments.html">View all departments</a>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🩺</div>
+                        <h3>Wellness Consultation</h3>
+                        <p>Routine check-ups and preventive care designed to keep you at your healthiest.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">👶</div>
+                        <h3>Pediatrics</h3>
+                        <p>Compassionate care for infants, children, and adolescents at every stage.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">❤️</div>
+                        <h3>Cardiology</h3>
+                        <p>Expert cardiovascular evaluations and heart health monitoring for all ages.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🌸</div>
+                        <h3>Women's Health</h3>
+                        <p>Dedicated consultations for women's wellness, reproductive health, and more.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Steps -->
+        <section class="home-process">
+            <div class="container">
+                <div class="section-header" style="margin-bottom: 52px;">
+                    <div>
+                        <span class="eyebrow">How It Works</span>
+                        <h2>From booking to confirmation in minutes</h2>
+                    </div>
+                </div>
+                <div class="steps-grid">
+                    <div class="step-item">
+                        <div class="step-num">1</div>
+                        <h3>Browse Services</h3>
+                        <p>Review available departments, clinicians, and consultation schedules.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-num">2</div>
+                        <h3>Book a Slot</h3>
+                        <p>Fill out the appointment form with your details and preferred date.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-num">3</div>
+                        <h3>Get Confirmed</h3>
+                        <p>Receive an instant confirmation with your appointment summary.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-num">4</div>
+                        <h3>View Records</h3>
+                        <p>Access your full appointment history from the records page anytime.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Band -->
+        <section class="home-cta">
+            <div class="container">
+                <div>
+                    <h2>Ready to schedule your visit?</h2>
+                    <p>Our team is ready to assist you. Book your appointment today.</p>
+                </div>
+                <a class="btn btn-light" href="appointment.html">Book an Appointment</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <strong>Ganzon Clinic</strong>
+                <span>Healthcare Appointment System</span>
+            </div>
+            <div class="footer-right">
+                <a href="departments.html">Services</a>
+                <a href="appointment.html">Appointments</a>
+                <a href="records.html">Records</a>
+                <span class="footer-copy">© <span id="year"></span> Ganzon Clinic</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <script src="js/home.js"></script>
+</body>
+</html>
